@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sscool-site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8173", "-d", "site"],
+      "port": 8173
+    },
+    {
+      "name": "sscool-site-2",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8174", "-d", "site"],
+      "port": 8174
+    },
+    {
+      "name": "sscool-site-3",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8175", "-d", "site"],
+      "port": 8175
+    }
+  ]
+}

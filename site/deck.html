@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sustainability Scool — Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Pacifico&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sage:#a4b89b; --sage-soft:#c9d6c2; --sage-tint:#eef2ea; --sage-deep:#6f8767;
+  --forest:#35482f; --lime:#b6c94c; --lime-deep:#8fa032; --tan:#c9995c;
+  --ink:#1b1f18; --ink-soft:#4c544a; --cream:#fbfaf5; --white:#fff;
+  --fd:"Montserrat",sans-serif; --fb:"Figtree",sans-serif; --fs:"Pacifico",cursive;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+body{font-family:var(--fb);color:var(--ink);background:#3a3f36;}
+img{display:block;max-width:100%;}
+
+@page{ size:1280px 720px; margin:0; }
+
+.slide{
+  position:relative; width:1280px; height:720px; overflow:hidden;
+  background:var(--cream); page-break-after:always; break-after:page;
+}
+.slide:last-child{page-break-after:auto;}
+
+/* ---------- type ---------- */
+.kicker{font-family:var(--fd);font-weight:700;font-size:13px;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--lime-deep);}
+.kicker.light{color:var(--sage-soft);}
+.h2{font-family:var(--fd);font-weight:800;line-height:1.06;letter-spacing:.02em;
+  text-transform:uppercase;font-size:52px;color:var(--ink);}
+.h2 em{font-style:normal;color:var(--lime-deep);}
+.script{font-family:var(--fs);color:var(--lime-deep);text-transform:none;letter-spacing:0;}
+.lede{font-size:20px;line-height:1.55;color:var(--ink-soft);max-width:44ch;}
+p{line-height:1.55;}
+
+/* pagination footer */
+.foot{position:absolute;bottom:30px;left:64px;right:64px;display:flex;
+  justify-content:space-between;align-items:center;
+  font-family:var(--fd);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--sage-deep);}
+.foot .dot{color:var(--lime-deep);}
+.dark .foot{color:var(--sage-soft);}
+
+/* decorative petals */
+.petals{position:absolute;opacity:.5;}
+
+/* ============ 1 — COVER ============ */
+.cover{background:radial-gradient(120% 120% at 78% 20%, #f4f6ee 0%, var(--cream) 55%);}
+.cover .band{position:absolute;inset:0;background:
+  linear-gradient(90deg, rgba(182,201,76,.16), transparent 42%);}
+.cover-copy{position:absolute;left:80px;top:118px;width:600px;z-index:3;}
+.cover .tag{font-family:var(--fs);font-size:30px;color:var(--lime-deep);margin:6px 0 26px;}
+.cover h1{font-family:var(--fd);font-weight:800;text-transform:uppercase;line-height:.92;}
+.cover .l1{display:block;color:var(--lime-deep);font-size:96px;letter-spacing:.06em;}
+.cover .l2{display:block;color:var(--ink);font-size:70px;letter-spacing:.02em;}
+.cover .lede{margin-top:26px;font-size:19px;}
+.cover .handle{margin-top:30px;display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--fd);font-weight:600;font-size:15px;color:var(--forest);
+  background:var(--white);padding:11px 20px;border-radius:40px;
+  box-shadow:0 10px 30px rgba(53,72,47,.12);}
+.cover-badge{position:absolute;left:80px;top:60px;width:52px;height:52px;border-radius:14px;
+  box-shadow:0 8px 22px rgba(53,72,47,.18);}
+.cover-stage{position:absolute;right:0;top:0;width:600px;height:720px;}
+.cover-disc{position:absolute;right:64px;top:150px;width:420px;height:420px;border-radius:50%;
+  background:conic-gradient(from 220deg,var(--lime),var(--sage),var(--tan),var(--lime));
+  filter:saturate(.85);opacity:.9;}
+.chip{position:absolute;border-radius:26px;overflow:hidden;border:6px solid var(--white);
+  box-shadow:0 24px 48px rgba(27,31,24,.22);}
+.chip img{width:100%;height:100%;object-fit:cover;}
+.chip.a{width:250px;height:320px;right:250px;top:120px;transform:rotate(-5deg);}
+.chip.b{width:210px;height:210px;right:70px;top:300px;transform:rotate(6deg);}
+.chip.c{width:180px;height:180px;right:300px;top:430px;transform:rotate(-8deg);}
+
+/* ============ generic split ============ */
+.pad{position:absolute;inset:0;padding:70px 80px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;height:100%;align-items:center;}
+.two.wide-r{grid-template-columns:0.9fr 1.1fr;}
+
+/* about */
+.stmt{font-family:var(--fd);font-weight:800;text-transform:uppercase;font-size:34px;
+  line-height:1.14;letter-spacing:.01em;margin-top:22px;color:var(--ink);}
+.stmt em{font-style:normal;color:var(--lime-deep);}
+.facts{list-style:none;display:flex;gap:40px;margin-top:38px;}
+.facts li{display:flex;flex-direction:column;}
+.facts strong{font-family:var(--fd);font-weight:800;font-size:46px;color:var(--forest);line-height:1;}
+.facts span{font-size:13px;color:var(--ink-soft);margin-top:8px;max-width:15ch;}
+
+/* value transform hero slide */
+.transform{background:var(--forest);}
+.transform .pad{color:var(--cream);}
+.transform .arrowrow{display:flex;align-items:center;gap:40px;margin-top:20px;}
+.tcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:24px;padding:30px 34px;flex:1;}
+.tcard .n{font-family:var(--fd);font-weight:700;font-size:14px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--lime);}
+.tcard .b{font-family:var(--fd);font-weight:800;font-size:30px;margin-top:12px;color:var(--white);text-transform:uppercase;}
+.tcard .s{font-size:15px;color:var(--sage-soft);margin-top:10px;}
+.arrow{font-size:44px;color:var(--lime);font-weight:800;}
+.transform h2.big{font-family:var(--fd);font-weight:800;text-transform:uppercase;
+  font-size:58px;line-height:1.02;letter-spacing:.02em;color:var(--white);max-width:20ch;}
+.transform h2.big em{font-style:normal;color:var(--lime);}
+
+/* who — audience cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:38px;}
+.acard{background:var(--white);border-radius:20px;overflow:hidden;
+  box-shadow:0 16px 34px rgba(27,31,24,.10);}
+.acard img{width:100%;height:150px;object-fit:cover;}
+.acard .body{padding:18px 18px 22px;}
+.acard h3{font-family:var(--fd);font-weight:700;font-size:16px;text-transform:uppercase;
+  letter-spacing:.01em;color:var(--forest);line-height:1.15;}
+.acard p{font-size:12.5px;color:var(--ink-soft);margin-top:9px;line-height:1.45;}
+
+/* flagship */
+.flag{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;height:100%;align-items:center;}
+.flag-photo{border-radius:26px;overflow:hidden;height:480px;box-shadow:0 24px 50px rgba(27,31,24,.22);}
+.flag-photo img{width:100%;height:100%;object-fit:cover;}
+.flabel{display:inline-block;font-family:var(--fd);font-weight:700;font-size:12px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--lime-deep);
+  background:var(--sage-tint);padding:7px 16px;border-radius:30px;}
+.steps{list-style:none;margin-top:26px;}
+.steps li{display:flex;align-items:center;gap:16px;padding:13px 0;
+  border-top:1px solid #e5e7dd;font-family:var(--fd);font-weight:600;font-size:16px;
+  text-transform:uppercase;letter-spacing:.02em;color:var(--ink);}
+.steps li span{font-family:var(--fd);font-weight:800;font-size:14px;color:var(--white);
+  background:var(--lime-deep);width:34px;height:34px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+
+/* workshop catalog rail */
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;
+  gap:18px;margin-top:34px;height:430px;}
+.wcard{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 12px 26px rgba(27,31,24,.14);}
+.wcard img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
+.wcard .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,24,16,.86) 0%,rgba(20,24,16,.15) 55%,transparent);}
+.wcard .txt{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;}
+.wcard .tag{font-family:var(--fd);font-weight:700;font-size:9.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--lime);}
+.wcard h4{font-family:var(--fd);font-weight:700;font-size:15px;color:var(--white);
+  text-transform:uppercase;line-height:1.1;margin-top:5px;}
+
+/* moments gallery */
+.moments-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:1fr 1fr;
+  gap:16px;height:470px;margin-top:30px;}
+.moment{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(27,31,24,.16);}
+.moment img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
+.moment.wide{grid-row:span 2;}
+.moment .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;
+  background:linear-gradient(to top,rgba(20,24,16,.8),transparent);
+  color:var(--white);font-family:var(--fd);font-weight:600;font-size:13px;
+  text-transform:uppercase;letter-spacing:.03em;z-index:2;}
+
+/* impact */
+.impact{background:var(--forest);}
+.impact .h2,.impact .stmt{color:var(--white);}
+.impact .lede{color:var(--sage-soft);}
+.prodgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;height:300px;}
+.prodgrid figure{border-radius:16px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.3);}
+.prodgrid img{width:100%;height:100%;object-fit:cover;}
+.brands{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin-top:8px;}
+.brands li{display:flex;align-items:center;gap:14px;}
+.bmark{width:44px;height:44px;border-radius:12px;flex-shrink:0;overflow:hidden;
+  background:var(--lime-deep);color:var(--white);font-family:var(--fd);font-weight:800;
+  font-size:18px;display:flex;align-items:center;justify-content:center;}
+.bmark img{width:100%;height:100%;object-fit:cover;}
+.binfo strong{display:block;font-family:var(--fd);font-weight:700;font-size:15px;color:var(--white);}
+.binfo span{font-size:12px;color:var(--sage-soft);}
+
+/* values FREEDOM */
+.values{background:var(--sage-tint);}
+.freedom{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:70px;}
+.freedom li{background:var(--white);border-radius:18px;padding:40px 16px;min-height:250px;
+  box-shadow:0 12px 26px rgba(27,31,24,.08);text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;}
+.freedom b{font-family:var(--fd);font-weight:800;font-size:52px;color:var(--lime-deep);display:block;line-height:1;}
+.freedom p{font-size:12.5px;color:var(--ink);line-height:1.35;}
+.freedom p strong{display:block;font-family:var(--fd);font-weight:700;font-size:13px;
+  text-transform:uppercase;color:var(--forest);margin-bottom:3px;}
+
+/* SDG */
+.sdg-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px;}
+.sdg-grid img{border-radius:10px;width:100%;height:196px;object-fit:cover;
+  display:block;}
+
+/* CTA */
+.cta{background:var(--forest);}
+.cta-inner{position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;padding:0 120px;}
+.cta img.badge{width:78px;height:78px;border-radius:20px;margin-bottom:24px;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);}
+.cta .script{font-size:30px;margin-bottom:18px;color:var(--lime);}
+.cta h2{font-family:var(--fd);font-weight:800;text-transform:uppercase;font-size:52px;
+  line-height:1.06;color:var(--white);letter-spacing:.02em;max-width:22ch;}
+.cta .pill{margin-top:34px;display:inline-flex;align-items:center;gap:11px;
+  background:var(--lime);color:var(--forest);font-family:var(--fd);font-weight:700;
+  font-size:17px;padding:16px 32px;border-radius:44px;text-transform:uppercase;letter-spacing:.04em;}
+.cta .handle{margin-top:22px;color:var(--sage-soft);font-family:var(--fd);
+  font-weight:600;letter-spacing:.14em;font-size:14px;}
+</style>
+</head>
+<body>
+
+<!-- ========== 1. COVER ========== -->
+<section class="slide cover">
+  <div class="band"></div>
+  <img class="cover-badge" src="assets/logo_badge.png" alt="">
+  <div class="cover-copy">
+    <p class="kicker">An Indonesian social enterprise</p>
+    <h1><span class="l1">Sustain</span><span class="l2">ability&nbsp;Scool</span></h1>
+    <p class="tag">learning that grows livelihoods</p>
+    <p class="lede">Affordable, hands-on workshops that help women, families and farming
+      communities turn what they already have — fresh milk, cacao, rice, herbs —
+      into small businesses that carry their own name.</p>
+    <span class="handle">◎ @SSCool_workshops</span>
+  </div>
+  <div class="cover-stage">
+    <div class="cover-disc"></div>
+    <figure class="chip a"><img src="assets/img/hero_cheese_handson.jpg" alt=""></figure>
+    <figure class="chip b"><img src="assets/img/hero_milk_pouring.jpg" alt=""></figure>
+    <figure class="chip c"><img src="assets/img/hero_taamtiir_flatlay.jpg" alt=""></figure>
+  </div>
+  <div class="foot"><span>Sustainability Scool</span><span class="dot">Profit · People · Planet</span></div>
+</section>
+
+<!-- ========== 2. ABOUT ========== -->
+<section class="slide">
+  <div class="pad">
+    <div class="two">
+      <div>
+        <p class="kicker">About us</p>
+        <div class="stmt">Not a school.<br>A <em>Scool.</em></div>
+        <p class="lede" style="margin-top:22px">Sustainability should be both serious
+          and joyful. We're a social enterprise built around one idea — communities
+          shouldn't sell their raw materials cheap when they can make something
+          remarkable with them.</p>
+        <ul class="facts">
+          <li><strong>13+</strong><span>participant brands launched</span></li>
+          <li><strong>4</strong><span>regions across Java's dairy belt</span></li>
+          <li><strong>10</strong><span>global challenges, one classroom</span></li>
+        </ul>
+      </div>
+      <div style="border-radius:26px;overflow:hidden;height:500px;box-shadow:0 24px 50px rgba(27,31,24,.2)">
+        <img src="assets/img/gal_outdoor_cooking.jpg" alt="" style="width:100%;height:100%;object-fit:cover">
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>About</span><span class="dot">02</span></div>
+</section>
+
+<!-- ========== 3. THE CORE IDEA (transform) ========== -->
+<section class="slide transform dark">
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:center;gap:44px">
+    <div>
+      <p class="kicker light" style="color:var(--lime)">The core idea</p>
+      <h2 class="big" style="margin-top:18px">The same milk, in <em>her own hands</em>,
+        becomes a brand.</h2>
+    </div>
+    <div class="arrowrow">
+      <div class="tcard">
+        <div class="n">Today</div>
+        <div class="b">Raw milk</div>
+        <div class="s">A dairy farmer in Boyolali sells fresh milk for very little.</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="tcard" style="background:rgba(182,201,76,.14);border-color:rgba(182,201,76,.4)">
+        <div class="n">After a workshop</div>
+        <div class="b">Mozzarella · Camembert · Butter</div>
+        <div class="s">Shelf-ready product under her own name — production, food safety, packaging, pricing.</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Learning that grows livelihoods</span><span class="dot">03</span></div>
+</section>
+
+<!-- ========== 4. WHO IT'S FOR ========== -->
+<section class="slide">
+  <div class="pad">
+    <p class="kicker">Who it's for</p>
+    <div class="h2" style="margin-top:12px">Made for <em>busy hands</em></div>
+    <div class="grid4">
+      <div class="acard">
+        <img src="assets/img/gal_cooking_station.jpg" alt="">
+        <div class="body"><h3>Women &amp; women's groups</h3>
+          <p>From village cooking circles to certified trainings run with community women's groups across Java.</p></div>
+      </div>
+      <div class="acard">
+        <img src="assets/img/ws_family_cheese_pot.jpg" alt="">
+        <div class="body"><h3>Families &amp; home producers</h3>
+          <p>Households that already process food at home and want to turn the day's milk into steady income.</p></div>
+      </div>
+      <div class="acard">
+        <img src="assets/img/hero_milk_pouring.jpg" alt="">
+        <div class="body"><h3>Dairy &amp; farming communities</h3>
+          <p>Farmers across Boyolali, Wonosobo, Yogyakarta and Bogor who could earn far more from cheese and butter.</p></div>
+      </div>
+      <div class="acard">
+        <img src="assets/img/aud_training.jpg" alt="">
+        <div class="body"><h3>Aspiring social entrepreneurs</h3>
+          <p>Anyone building a venture around the ten challenges — production, food safety, packaging, branding.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Who it's for</span><span class="dot">04</span></div>
+</section>
+
+<!-- ========== 5. FLAGSHIP ========== -->
+<section class="slide">
+  <div class="pad">
+    <div class="flag">
+      <div class="flag-photo"><img src="assets/img/flagship_lab_training.jpg" alt=""></div>
+      <div>
+        <span class="flabel">Flagship program</span>
+        <div class="h2" style="margin-top:18px;font-size:40px">Artisan dairy &amp;<br>cheese-making</div>
+        <p class="lede" style="margin-top:16px;font-size:17px">From a shared pot of fresh milk to
+          market-ready mozzarella, cheddar, gouda, camembert, halloumi and cultured butter.</p>
+        <ol class="steps">
+          <li><span>1</span>Community cooking circles</li>
+          <li><span>2</span>Classroom &amp; food-safety theory</li>
+          <li><span>3</span>Packaging, labeling &amp; pricing</li>
+          <li><span>4</span>Launch under your own brand</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Workshops</span><span class="dot">05</span></div>
+</section>
+
+<!-- ========== 6. WORKSHOP CATALOG ========== -->
+<section class="slide">
+  <div class="pad">
+    <p class="kicker">Workshops</p>
+    <div class="h2" style="margin-top:12px">Hands-on, <em>from day one</em></div>
+    <div class="wgrid">
+      <div class="wcard"><img src="assets/img/ws_cake_bakery.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Food</div><h4>Cake &amp; Bakery Basics</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_chocolate_beantobar.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Food</div><h4>Bean-to-Bar Chocolate</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_rice_vinegar.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Food · Waste</div><h4>Rice Vinegar Fermentation</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_water_filter.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Water</div><h4>Community Water Filter</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_camembert.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Food</div><h4>Camembert Cheese</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_tempe_almond.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Food · Health</div><h4>Tempe &amp; Almond</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_soap_handcream.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Health · Waste</div><h4>Natural Soap &amp; Cream</h4></div></div>
+      <div class="wcard"><img src="assets/img/ws_vanilla.jpg" alt=""><div class="ov"></div><div class="txt"><div class="tag">Biodiversity</div><h4>Vanilla Cultivation</h4></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Eleven workshops a month, and growing</span><span class="dot">06</span></div>
+</section>
+
+<!-- ========== 7. MOMENTS ========== -->
+<section class="slide">
+  <div class="pad">
+    <p class="kicker">Real moments</p>
+    <div class="h2" style="margin-top:12px">One shared pot <em>at a time</em></div>
+    <div class="moments-grid">
+      <figure class="moment wide"><img src="assets/img/gal_group_photo.jpg" alt=""><figcaption class="cap">Graduation day, cheese-making training</figcaption></figure>
+      <figure class="moment"><img src="assets/img/gal_cooking_station.jpg" alt=""><figcaption class="cap">Village cooking circle</figcaption></figure>
+      <figure class="moment"><img src="assets/img/gal_salad_cups.jpg" alt=""><figcaption class="cap">Serving what we made</figcaption></figure>
+      <figure class="moment" style="grid-column:span 2"><img src="assets/img/gal_outdoor_cooking.jpg" alt=""><figcaption class="cap">Open-air dairy session</figcaption></figure>
+    </div>
+  </div>
+  <div class="foot"><span>Real moments</span><span class="dot">07</span></div>
+</section>
+
+<!-- ========== 8. IMPACT ========== -->
+<section class="slide impact dark">
+  <div class="pad">
+    <div class="two wide-r" style="align-items:stretch">
+      <div style="display:flex;flex-direction:column;justify-content:center">
+        <p class="kicker light" style="color:var(--lime)">Impact</p>
+        <div class="h2" style="margin-top:12px">From workshop<br><em style="color:var(--lime)">to shelf</em></div>
+        <p class="lede" style="margin-top:16px;font-size:16px">Graduates don't leave with certificates —
+          they leave with products. Real brands, several halal-certified, selling today.</p>
+        <ul class="brands">
+          <li><span class="bmark"><img src="assets/img/prod_dieng_butter.jpg" alt=""></span><div class="binfo"><strong>Dieng Valley Creamery</strong><span>Cultured butter — Wonosobo</span></div></li>
+          <li><span class="bmark">B</span><div class="binfo"><strong>Boyolali Farm Cheese</strong><span>Mozzarella &amp; cheddar</span></div></li>
+          <li><span class="bmark">K</span><div class="binfo"><strong>KejuGJA</strong><span>Mozzarella &amp; gouda — Yogyakarta</span></div></li>
+          <li><span class="bmark">M</span><div class="binfo"><strong>Maucitfood</strong><span>Halal mozzarella — Bogor</span></div></li>
+          <li><span class="bmark"><img src="assets/img/prod_cheddar_farm.jpg" alt=""></span><div class="binfo"><strong>Original Natural Farm</strong><span>Halal cheddar &amp; cotija</span></div></li>
+          <li><span class="bmark"><img src="assets/img/prod_amaya_board.jpg" alt=""></span><div class="binfo"><strong>Moon River / Amaya</strong><span>Sliced cheese portions</span></div></li>
+        </ul>
+      </div>
+      <div style="display:flex;flex-direction:column;justify-content:center;gap:16px">
+        <div class="prodgrid">
+          <figure><img src="assets/img/prod_goat_cheddar.jpg" alt=""></figure>
+          <figure><img src="assets/img/prod_dieng_butter.jpg" alt=""></figure>
+          <figure><img src="assets/img/prod_amaya_board.jpg" alt=""></figure>
+          <figure><img src="assets/img/prod_fresh_rounds.jpg" alt=""></figure>
+          <figure><img src="assets/img/prod_cheddar_farm.jpg" alt=""></figure>
+          <figure><img src="assets/img/prod_blue_cheese.jpg" alt=""></figure>
+        </div>
+        <p style="color:var(--sage-soft);font-size:13px;font-style:italic;text-align:center">
+          Every product here began as a practice batch.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Impact</span><span class="dot">08</span></div>
+</section>
+
+<!-- ========== 9. VALUES ========== -->
+<section class="slide values">
+  <div class="pad">
+    <p class="kicker">Our values</p>
+    <div class="h2" style="margin-top:12px">We call it <span class="script" style="font-size:56px">freedom</span></div>
+    <p class="lede" style="margin-top:14px">Seven commitments that shape every workshop, partnership and product.</p>
+    <ol class="freedom">
+      <li><b>F</b><p><strong>Focus</strong>on sustainability</p></li>
+      <li><b>R</b><p><strong>Respect</strong>for people &amp; nature</p></li>
+      <li><b>E</b><p><strong>Embrace</strong>diversity</p></li>
+      <li><b>E</b><p><strong>Empower</strong>families &amp; communities</p></li>
+      <li><b>D</b><p><strong>Drive</strong>positive changes</p></li>
+      <li><b>O</b><p><strong>Openly</strong>collaborative</p></li>
+      <li><b>M</b><p><strong>Mindful</strong>in all we do</p></li>
+    </ol>
+  </div>
+  <div class="foot"><span>Our values</span><span class="dot">09</span></div>
+</section>
+
+<!-- ========== 10. SDG ========== -->
+<section class="slide">
+  <div class="pad">
+    <p class="kicker">Field of work</p>
+    <div class="h2" style="margin-top:12px">Aligned to the <em>UN Global Goals</em></div>
+    <p class="lede" style="margin-top:14px">Our ten fields of work map onto the United Nations Sustainable
+      Development Goals — every workshop starts from one and ends in something you can hold, eat, use or sell.</p>
+    <ul class="sdg-grid" style="list-style:none">
+      <li><img src="assets/sdg/goal-6.png" alt=""></li>
+      <li><img src="assets/sdg/goal-2.png" alt=""></li>
+      <li><img src="assets/sdg/goal-7.png" alt=""></li>
+      <li><img src="assets/sdg/goal-12.png" alt=""></li>
+      <li><img src="assets/sdg/goal-15.png" alt=""></li>
+      <li><img src="assets/sdg/goal-13.png" alt=""></li>
+      <li><img src="assets/sdg/goal-3.png" alt=""></li>
+      <li><img src="assets/sdg/goal-8.png" alt=""></li>
+      <li><img src="assets/sdg/goal-10.png" alt=""></li>
+      <li><img src="assets/sdg/goal-16.png" alt=""></li>
+    </ul>
+  </div>
+  <div class="foot"><span>Field of work</span><span class="dot">10</span></div>
+</section>
+
+<!-- ========== 11. CTA ========== -->
+<section class="slide cta dark">
+  <div class="cta-inner">
+    <img class="badge" src="assets/logo_badge.png" alt="">
+    <p class="script">come make something with us</p>
+    <h2>Your hands already know how. We'll teach them the rest.</h2>
+    <span class="pill">◎ Join a workshop</span>
+    <p class="handle">@SSCool_workshops · Java, Indonesia</p>
+  </div>
+  <div class="foot"><span>Sustainability Scool</span><span class="dot">Profit · People · Planet — Sustainable</span></div>
+</section>
+
+</body>
+</html>

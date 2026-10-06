@@ -1,0 +1,112 @@
+# SSCool Website — Review Questions for the NGO Head
+
+The current site (index.html) was built without your input. Before we treat it as final, these
+are the decisions it already makes on its own that need your sign-off. Grouped by theme.
+
+---
+
+## 1. Audience — who is this site actually for?
+
+The site is written in English-first, with an ID/EN toggle, and speaks to a broad public.
+But the workshops serve rural Indonesian women and farming communities.
+
+1. Who is the **primary** visitor you most want this page to reach: prospective *workshop
+   participants*, *donors/funders*, *partners* (government, cooperatives, NGOs), *volunteers/
+   teachers*, or *the general public/press*?
+2. If you had to rank those five, what's the order? (The homepage can only truly serve one or
+   two well.)
+3. Are your actual participants likely to visit a website at all, or do they reach you through
+   Instagram, WhatsApp, community groups, and government partners? (This changes whether the
+   site is a recruitment tool or a credibility/funding tool.)
+4. Should the default language be **Indonesian**, not English?
+5. Is the primary audience domestic (Indonesia) or international (funders, diaspora, press)?
+
+## 2. Goals — what should the site accomplish?
+
+Right now the main calls-to-action are "Join a Workshop," "Become a teacher," and "Support the work."
+
+6. What is the **one action** you want most visitors to take?
+7. Is the near-term priority **enrolling participants**, **raising money/donations**,
+   **attracting partners**, or **building legitimacy**?
+8. How do you measure success for this site — sign-ups, inquiries, donations, partnership
+   leads, or simply "we look professional"?
+9. Is there a fundraising/donation goal the site should support (and are you set up to receive
+   donations)?
+
+## 3. Scope & narrative — dairy vs. the full mission
+
+**This is the biggest gap.** Your profile frames SSCool around **ten global challenges** (water,
+food, energy, waste, biodiversity, climate, health, finance, inequality, peace) and social
+entrepreneurship broadly. The site instead leads hard with **dairy & cheese-making** ("the same
+milk…" is the hero) and lists ~11 food workshops.
+
+10. Is dairy/cheese the **face** of SSCool, or just the most-documented example? Should the
+    hero lead with the broad mission instead?
+11. Are you comfortable being perceived primarily as a "cheese-making" or "artisan food"
+    organization?
+12. Should the ten global challenges be central (as in your profile), or kept as a supporting
+    section (as the site currently does under "challenges")?
+13. The site name reads "Sustainability Scool / SCOOL." Is the intentional "Scool" (not
+    School) spelling confirmed for the website, or does it risk looking like a typo to funders?
+
+## 4. Workshops — accuracy and offer
+
+The site lists 11 workshops (artisan dairy, cake & bakery, bean-to-bar chocolate, rice vinegar,
+cheese fondue, tempe & almond, community water filter, natural soap & hand cream, Rumah Aman
+Donders visit, vanilla cultivation, camembert, chocolate bar making).
+
+14. Are **all** of these real, currently-offered workshops? Any that are aspirational,
+    discontinued, or one-off?
+15. Which is genuinely the **flagship**? (Site says artisan dairy & cheese-making.)
+16. Should the site show **pricing, dates, locations, or duration** — or is enrollment handled
+    entirely offline/by message?
+17. "Rumah Aman Donders Visit" — is this partnership/context accurate and okay to show
+    publicly?
+
+## 5. Proof, impact & credibility
+
+The site references participant brands and impact but the profile has **no quantitative metrics**.
+
+18. Can we publish real numbers — participants trained, workshops held, businesses launched,
+    regions reached? What's accurate?
+19. Are the **participant brands** (KejuGJA, Boyolali Farm Cheese, Dieng Valley Creamery,
+    MAUCITFOOD, etc.) okay to name and show publicly? Do you have their permission?
+20. Are the **photos** on the site cleared for use — do the women/participants shown consent to
+    appearing on a public website?
+21. Do you have any testimonials, partner logos, press, or certifications we should feature?
+
+## 6. Get Involved / contact
+
+22. "Become a teacher" and "Support the work" — are these real programs you can currently
+    handle inquiries for?
+23. Where should inquiries go — email, WhatsApp, a form, Instagram DM? What's the real contact
+    channel?
+24. Should donations be accepted through the site, and if so, via what (bank transfer, a
+    platform, etc.)?
+
+## 7. Brand, voice & visual identity
+
+25. Is the current tone ("learning that grows livelihoods," playful, warm) right for how you
+    want SSCool to sound?
+26. Is the green/earthy visual style and the logo on-brand and approved?
+27. Should the "FREEDOM" values acronym and the triple-bottom-line (Profit/People/Planet) be
+    featured as prominently as in your profile?
+
+## 8. Structure & priorities
+
+Current page order: Hero → About → Proof → Who it's for → Workshops → Moments → Impact →
+Values → 10 Challenges → Get Involved → Contact.
+
+28. Does this order match your priorities, or should something (e.g. the mission, impact, or
+    donation ask) move higher?
+29. Is anything **missing** you'd expect — team/founder story, financials/transparency, annual
+    report, blog/news, legal status of the organization?
+30. Is anything on the site you'd want **removed**?
+
+## 9. Governance & ownership
+
+31. Who has final approval on wording, especially the mission statement?
+32. Who will keep the site updated (new workshops, photos, events) after launch?
+33. Are there any legal/registration details (org status, address, tax ID) that must appear?
+34. Is there anything currently on the site that is **factually wrong or overstated** that we
+    should fix immediately?
